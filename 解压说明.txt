@@ -1,0 +1,36 @@
+﻿兰烨 分卷压缩包 —— 怎么解压
+================================
+
+这里有两个版本，按你的显卡选一个，不用都下：
+
+  lanye-8g\    8G 版（7.16 GB，4 卷）—— 显存 8 GB 以上
+  lanye-16g\   16G 版（24.29 GB，14 卷）—— 显存 14 GB 以上
+
+一、下载
+  把同一个版本文件夹里的 .rar 全部下下来（少一个都解不开）。
+  放在同一个文件夹里，不要改名。
+
+二、解压
+  右键点 part1（8G 版是 lanye-8g.part1.rar，16G 版是 lanye-16g.part01.rar）
+  → 「解压到当前文件夹」或「解压到 lanye-xx\」
+  只用点 part1，WinRAR 会自动把后面的卷依次接上。
+  用 7-Zip 也能解：右键 part1 → 7-Zip → 解压到当前文件夹。
+
+  解压后应该得到一个 lanye-8g 或 lanye-16g 文件夹，
+  里面是：使用说明.docx、装我.cmd、models\、scripts\、lanye-chat\
+  看到这些就对了，然后双击「装我.cmd」（它会先自检，再告诉你下一步）。
+
+三、校验（可选）
+  每个文件夹里有 SHA256SUMS.txt，PowerShell 里这样验：
+
+  Get-Content SHA256SUMS.txt | ForEach-Object {
+    $h,$f = $_ -split '  ',2
+    if ((Get-FileHash $f -Algorithm SHA256).Hash.ToLower() -ne $h) { "损坏: $f" }
+  }
+
+  没有任何输出 = 全部完好。
+
+四、注意
+  · 分卷必须放在同一个目录，缺卷会提示「需要下一压缩分卷」。
+  · 不要用「解压到 xxx\」以外的奇怪路径；路径里有中文/空格没问题。
+  · 解压后文件总大小 8G 版 7.16 GB、16G 版 24.29 GB，磁盘要留够空间。
