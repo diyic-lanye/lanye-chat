@@ -62,7 +62,7 @@ AstrBot · LM Studio · Qwen / unsloth / mradermacher / HauhauCS · SnowLuma / N
 完整清单见包内 lanye-chat\第三方组件与致谢.md
 ```
 
-## 上传附件命名
+## 上传附件命名（由于GitHub上传太慢，还未上传，请使用网盘链接）
 
 ```
 lanye-8g.zip     ← 双击 E:\release\lanye-8g 打包
