@@ -1,3 +1,9 @@
+16g版本（推荐）
+链接：https://pan.quark.cn/s/f03963f05c56?pwd=Wiyx
+
+8g版本（模型比较笨）
+https://pan.quark.cn/s/2b5379ce6c42?pwd=fU66
+
 # lanye-chat
 兰烨 · 本地跑的 QQ 聊天机器人（8G / 16G 两版）
 [发布说明.md](https://github.com/user-attachments/files/35567785/default.md)
@@ -102,7 +108,7 @@ Get-Content SHA256SUMS.txt | ForEach-Object {
 - 模型、插件、脚本全部随包；安装时的临时目录由脚本参数决定
 - 画图插件里的 ComfyUI 路径由 `wire-up.ps1` 现场写入，不再写死
 
-### 运行前提（别人电脑上）
+### 运行前提
 
 | 需要 | 说明 |
 |---|---|
@@ -112,7 +118,7 @@ Get-Content SHA256SUMS.txt | ForEach-Object {
 | 显卡 | 8G 版 ≥ 8 GB；16G 版 ≥ 14 GB（N 卡 CUDA / A 卡 Vulkan，脚本自动选） |
 | 画图（可选） | 仅 N 卡；另外要自己下 ComfyUI 便携版（约 1 GB） |
 
-### 两个版本都能在 AMD 卡上跑
+### 两个版本理论上都能在 AMD 卡上跑（未测试）
 
 - 聊天 / 记忆 / 看图 / B 站：能
 - 语音（16G）：能（走 CPU + 联网）
