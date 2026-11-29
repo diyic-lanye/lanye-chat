@@ -6,7 +6,6 @@
 兰烨 v1.0 · 本地 QQ 聊天助手（8G / 16G 双版本 · 离线包）
 ```
 
-## Release 说明（贴到 Describe this release）
 
 ```markdown
 全套跑在你自己电脑上：本地模型、本地记忆、本地画图。不花钱调 API，聊天记录不出本机。
